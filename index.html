@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallora – Free HD & 4K Wallpapers</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+content="Discover beautiful free wallpapers for your desktop and mobile. Explore nature, cars, space, technology and more in HD and 4K.">
+
+<meta name="keywords"
+content="free wallpapers, HD wallpapers, 4K wallpapers, desktop wallpapers, nature wallpapers, car wallpapers">
+
+<meta name="author" content="Wallora">
+
+<meta name="theme-color" content="#090909">
+<link rel="icon" href="favicon.svg">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">WALLORA<span>.</span></a>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#gallery">Explore</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+    </header>
+
+    <section class="hero">
+        <p class="tagline">YOUR WALLPAPER DESTINATION</p>
+        <h1>Discover Your Next<br>
+            <span>Wallpaper.</span>
+        </h1>
+        <p class="subtitle">
+            Explore beautiful wallpapers for your desktop and mobile.
+        </p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                placeholder="Search wallpapers...">
+            <button onclick="searchWallpapers()">Search</button>
+        </div>
+    </section>
+
+    
+<section class="categories" id="categories">
+    <h2>Explore Categories</h2>
+
+    <div class="category-list">
+        <button class="category-btn active"
+            onclick="setCategory('All')">All</button>
+
+        <button class="category-btn"
+            onclick="setCategory('Nature')">Nature</button>
+
+        <button class="category-btn"
+            onclick="setCategory('Cars')">Cars</button>
+
+        <button class="category-btn"
+            onclick="setCategory('Technology')">Technology</button>
+
+        <button class="category-btn"
+            onclick="setCategory('Space')">Space</button>
+    </div>
+</section>
+
+
+    
+<section class="gallery-section" id="gallery">
+
+    <div class="gallery-header">
+        <div>
+            <h2>Featured Wallpapers</h2>
+            <p id="wallpaperCount">Showing wallpapers</p>
+        </div>
+
+        <div class="filter-controls">
+            <select id="resolutionFilter"
+                onchange="setResolution(this.value)">
+                <option value="All">All Resolutions</option>
+                <option value="HD">HD</option>
+                <option value="Full HD">Full HD</option>
+                <option value="2K">2K</option>
+                <option value="4K">4K</option>
+            </select>
+
+            <button class="reset-btn"
+                onclick="resetFilters()">Reset</button>
+        </div>
+    </div>
+
+    <div class="gallery" id="wallpaperGallery"></div>
+
+</section>
+
+
+
+<!-- Wallpaper Preview Modal -->
+<div class="preview-modal" id="previewModal">
+    <div class="preview-content">
+        <button class="close-preview" id="closePreview">&times;</button>
+
+        <img id="previewImage" src="" alt="Wallpaper preview">
+
+        <div class="preview-details">
+            <h2 id="previewTitle"></h2>
+            <p id="previewCategory"></p>
+            <a id="previewDownload" href="" target="_blank"
+               rel="noopener" class="download-btn">
+                Open / Download Wallpaper
+            </a>
+        </div>
+    </div>
+</div>
+
+
+    <footer>
+    <h2>WALLORA<span>.</span></h2>
+
+    <p>Beautiful wallpapers. Free to explore.</p>
+
+    <div class="footer-links">
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+    </div>
+
+    <p>© 2026 Wallora. All rights reserved.</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
