@@ -1,0 +1,6 @@
+cat > robots.txt <<'EOF'
+User-agent: *
+Allow: /
+
+Sitemap: https://wallora-cd0.pages.dev/sitemap.xml
+EOF

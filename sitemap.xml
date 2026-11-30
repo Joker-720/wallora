@@ -1,0 +1,22 @@
+cat > sitemap.xml <<'EOF'
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://wallora-cd0.pages.dev/</loc>
+  </url>
+
+  <url>
+    <loc>https://wallora-cd0.pages.dev/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://wallora-cd0.pages.dev/contact.html</loc>
+  </url>
+
+  <url>
+    <loc>https://wallora-cd0.pages.dev/privacy.html</loc>
+  </url>
+
+</urlset>
+EOF
